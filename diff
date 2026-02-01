@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prototipo de Batería | Landing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    h2 {
+      color: #203a43;
+      margin-bottom: 15px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    ul li {
+      margin-bottom: 10px;
+    }
+    .cta {
+      background: #2c5364;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      border-radius: 10px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background: #00c6ff;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+    }
+    .cta a:hover {
+      background: #00a8d6;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header style="position:relative; overflow:hidden;">
+    <div style="position:absolute; inset:0; background:radial-gradient(circle at top, rgba(0,198,255,0.35), transparent 60%), linear-gradient(135deg, #0f2027, #203a43, #2c5364);"></div>
+    <div style="position:relative; z-index:2; max-width:900px; margin:auto;">
+      <h1 style="font-size:3rem; margin-bottom:15px;">🔋⚡ La energía del futuro empieza hoy</h1>
+      <p style="font-size:1.3rem; margin-bottom:25px;">Un prototipo de batería innovador que busca mayor eficiencia, mejor rendimiento y un enfoque sostenible.</p>
+      <a href="https://forms.gle/5ioiCJMWoShZrVm37" style="display:inline-block; padding:18px 36px; background:#00c6ff; color:#000; font-weight:bold; border-radius:40px; text-decoration:none; font-size:1.1rem;">👉 Participa en la encuesta</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="box">
+      <h2>🚨 El problema</h2>
+      <p>Las baterías tradicionales presentan una duración limitada, tiempos de carga prolongados y generan un impacto ambiental considerable, lo que afecta tanto al usuario como al entorno.</p>
+      <ul>
+        <li>Baja eficiencia energética</li>
+        <li>Rápido desgaste</li>
+        <li>Materiales poco sostenibles</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>💡 Nuestra solución</h2>
+      <p>Este prototipo de batería propone una alternativa innovadora que busca optimizar el rendimiento energético y reducir el impacto ambiental, priorizando la experiencia del usuario.</p>
+    </div>
+
+    <div class="box">
+      <h2>✅ Beneficios principales</h2>
+      <ul>
+        <li>🔋 Mayor duración y eficiencia</li>
+        <li>⚡ Mejor rendimiento energético</li>
+        <li>🌱 Enfoque sostenible</li>
+        <li>⚙️ Diseño innovador</li>
+        <li>👥 Pensado para el usuario</li>
+      </ul>
+    </div>
+
+    <div class="cta">
+      <h2>📝 Tu opinión es importante</h2>
+      <p>Ayúdanos a validar este prototipo completando nuestra encuesta. Tu respuesta nos permitirá mejorar esta solución energética.</p>
+      <a href="https://forms.gle/5ioiCJMWoShZrVm37">👉 Completar encuesta</a>
+      <p style="margin-top:15px; font-size:0.9rem;">Tu opinión nos ayuda a mejorar este prototipo</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 • Proyecto académico – Prototipo de batería</p>
+  </footer>
+
+</body>
+</html>
+
